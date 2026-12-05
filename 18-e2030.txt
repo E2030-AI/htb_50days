@@ -1,0 +1,20 @@
+# DAY 18
+
+-# Date: 2026-12-01
+
+🎯 **What I Worked On:**
+Keeping up the HTB hackathon streak on a busy Tuesday is a challenge, so I picked "Vulnerability Assessment" today. It’s a quick, well-paced blend of theory and practical labs that fit right into a packed schedule.
+
+📈 **Progress:**
+
+> **Level:** 27
+> **Total XP:** 10623
+> **Streak:** 30 weeks
+
+✅ **What I Completed:**
+- Completed the "Vulnerability Assessment" module on HTB Academy
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/108>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/18-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/18-e2030-cert.png)

@@ -1,0 +1,20 @@
+# DAY 14
+
+-# Date: 2026-11-27
+
+🎯 **What I Worked On:**
+With my mind occupied by things other than cybersecurity today, I decided to do the bare minimum for the hackathon and picked a "Very Easy" rated challenge called "SpookyPass". It turned out to be... genuinely very easy. I was actually surprised, since I kept waiting for some kind of catch.
+
+📈 **Progress:**
+
+> **Level:** 26
+> **Total XP:** 9468
+> **Streak:** 29 weeks
+
+✅ **What I Completed:**
+- Completed the "SpookyPass" Challenge (and reached level 26)
+
+📎 **Proof:**
+⠀
+[Solved Challenge - "SpookyPass"](<https://labs.hackthebox.com/achievement/challenge/3508185/806>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/14-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/14-e2030-cert.png)

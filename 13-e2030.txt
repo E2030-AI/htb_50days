@@ -1,0 +1,20 @@
+# DAY 13
+
+-# Date: 2026-11-26
+
+🎯 **What I Worked On:**
+Since I was short on time today, I opted for the theory-only "Security Incident Reporting" module, which was just reading.
+
+📈 **Progress:**
+
+> **Level:** 25
+> **Total XP:** 9368
+> **Streak:** 29 weeks
+
+✅ **What I Completed:**
+- Completed the "Security Incident Reporting" module on HTB Academy
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/238>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/13-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/13-e2030-cert.png)

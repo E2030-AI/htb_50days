@@ -1,0 +1,22 @@
+# DAY 1
+
+-# Date: 2026-11-14
+
+🎯 **What I Worked On:**
+I was wondering where to kick off this hackathon, so I hopped onto the Academy page and spotted an unfinished module: Introduction to Bash Scripting (20%). I figured it would be a great warm-up to ease into things and tidy up my dashboard at the same time.
+
+📈 **Progress:**
+
+> **Level:** 20
+> **Total XP:** 6535
+> **Streak:** 26 weeks
+
+✅ **What I Completed:**
+- Refreshed my Bash scripting fundamentals
+- Completed the Introduction to Bash Scripting module on HTB Academy
+- Learned that in this case, it's not immediately obvious that echo "${var: -20}" differs from echo $var | tail -c 20 - and the same goes for ${#var} vs. $(echo $var | wc -c)!
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/21>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/01-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/01-e2030-cert.png)

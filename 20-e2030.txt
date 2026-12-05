@@ -1,0 +1,20 @@
+# DAY 20
+
+-# Date: 2026-12-03
+
+🎯 **What I Worked On:**
+Today was just as packed as yesterday (and the day before!), so I jumped into "Introduction to Python 3". Since I already know Python, I skipped straight to the hands-on challenges.
+
+📈 **Progress:**
+
+> **Level:** 29
+> **Total XP:** 11628
+> **Streak:** 30 weeks
+
+✅ **What I Completed:**
+- Completed the "Introduction to Python 3" module on HTB Academy (and reached level 29)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/88>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/20-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/20-e2030-cert.png)

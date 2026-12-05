@@ -1,0 +1,20 @@
+# DAY 10
+
+-# Date: 2026-11-23
+
+🎯 **What I Worked On:**
+Today I felt like trying something completely new, so I checked out the "Challenges" section. The catchy name "First Contact" immediately caught my eye, and I figured it would be a fitting choice for my very first challenge.
+
+📈 **Progress:**
+
+> **Level:** 24
+> **Total XP:** 8623
+> **Streak:** 28 weeks
+
+✅ **What I Completed:**
+- Completed the "First Contact" Challenge
+
+📎 **Proof:**
+⠀
+[Solved Challenge - First Contact](<https://labs.hackthebox.com/achievement/challenge/3508185/1344>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/10-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/10-e2030-cert.png)

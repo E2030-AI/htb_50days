@@ -1,0 +1,20 @@
+# DAY 5
+
+-# Date: 2026-11-18
+
+🎯 **What I Worked On:**
+I initially planned to tackle a machine today and picked one at random. It turned out to involve analyzing Elastic logs, and unfortunately, Elastic and I just don't get along (Splunk is a whole different story). After an hour of struggling, I decided to call it quits and pivoted to a new Sherlock called "SSHole," which turned out to be a quick and enjoyable challenge.
+
+📈 **Progress:**
+
+> **Level:** 21
+> **Total XP:** 7240
+> **Streak:** 28 weeks
+
+✅ **What I Completed:**
+- Completed the "SSHole" Sherlock
+
+📎 **Proof:**
+⠀
+[Solved Sherlock - SSHole](<https://labs.hackthebox.com/achievement/sherlock/3508185/1947>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/05-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/05-e2030-cert.png)

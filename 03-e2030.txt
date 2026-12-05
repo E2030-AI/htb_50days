@@ -1,0 +1,22 @@
+# DAY 3
+
+-# Date: 2026-11-16
+
+🎯 **What I Worked On:**
+Today, I was still in a Wireshark mood, so I kept the momentum going and jumped into another log analysis Sherlock challenge called "Noxious" to keep practicing my network traffic investigation skills.
+
+📈 **Progress:**
+
+> **Level:** 21
+> **Total XP:** 6910
+> **Streak:** 28 weeks
+
+✅ **What I Completed:**
+- Completed the "Noxious" Sherlock
+- Earned enough XP to lock in another weekly streak right on Monday and leveled up in the process
+- It took a bit of time since working with NTLMv2 authentication and stitching hashes together was completely new to me, so I'm really happy to have picked up these new skills!
+
+📎 **Proof:**
+⠀
+[Solved Sherlock - Noxious](<https://labs.hackthebox.com/achievement/sherlock/3508185/747>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/03-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/03-e2030-cert.png)

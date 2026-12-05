@@ -1,0 +1,22 @@
+# DAY 2
+
+-# Date: 2026-11-15
+
+🎯 **What I Worked On:**
+On day two, I felt like playing around with Wireshark and digging into some logs. I decided to jump into a Sherlock challenge called "PCAP Analysis" to get some hands-on network traffic practice.
+
+📈 **Progress:**
+
+> **Level:** 20
+> **Total XP:** 6700
+> **Streak:** 27 weeks
+
+✅ **What I Completed:**
+- Completed the "PCAP Analysis" Sherlock
+- Earned the missing XP with plenty to spare to keep my weekly streak alive
+- Even though it's rated Very Easy, it actually took a hint to point me toward using the Conversations summary instead of checking timestamps on individual packets (it kept bugging me that the answer mask had a different number of decimal places!)
+
+📎 **Proof:**
+⠀
+[Solved Sherlock - PCAP Analysis](<https://labs.hackthebox.com/achievement/sherlock/3508185/1890>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/02-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/02-e2030-cert.png)

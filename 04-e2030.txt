@@ -1,0 +1,20 @@
+# DAY 4
+
+-# Date: 2026-11-17
+
+🎯 **What I Worked On:**
+Tuesdays are usually pretty packed for me, leaving little time for extra learning. Because of that, I browsed through the remaining free modules looking for something quick to complete - and found "Bug Bounty Hunting Process." It’s a short, reading-focused module that fit right into my tight schedule.
+
+📈 **Progress:**
+
+> **Level:** 21
+> **Total XP:** 7060
+> **Streak:** 28 weeks
+
+✅ **What I Completed:**
+- Completed the Bug Bounty Hunting Process module on HTB Academy
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/161>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/04-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/04-e2030-cert.png)

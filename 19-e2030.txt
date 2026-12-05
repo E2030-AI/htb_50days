@@ -1,0 +1,20 @@
+# DAY 19
+
+-# Date: 2026-12-02
+
+🎯 **What I Worked On:**
+Today was just as packed as yesterday, so I took advantage of some slower classes (shhh...) to knock out another module: "JavaScript Deobfuscation." Best part? I earned a super cool badge featuring a cat and a ball of yarn.
+
+📈 **Progress:**
+
+> **Level:** 28
+> **Total XP:** 11058
+> **Streak:** 30 weeks
+
+✅ **What I Completed:**
+- Completed the "JavaScript Deobfuscation" module on HTB Academy (and reached level 28)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/41>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/19-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/19-e2030-cert.png)

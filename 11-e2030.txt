@@ -1,0 +1,21 @@
+# DAY 11
+
+-# Date: 2026-11-24
+
+🎯 **What I Worked On:**
+Still riding the wave from yesterday's fun, I decided to stick with this section. I came across "Lucky Dice", which hit a nostalgic note - I used to build similar games for university projects back in the day.
+
+📈 **Progress:**
+
+> **Level:** 24
+> **Total XP:** 8753
+> **Streak:** 29 weeks
+
+✅ **What I Completed:**
+- Completed the "Lucky Dice" Challenge
+- Earned XP to hit a 29-week streak
+
+📎 **Proof:**
+⠀
+[Solved Challenge - Lucky Dice](<https://labs.hackthebox.com/achievement/challenge/3508185/1180>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/11-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/11-e2030-cert.png)

@@ -1,0 +1,20 @@
+# DAY 9
+
+-# Date: 2026-11-22
+
+🎯 **What I Worked On:**
+Since I got a rather late start today, I opted for something easy and not too time-consuming – the "Introduction to Information Security" module.
+
+📈 **Progress:**
+
+> **Level:** 24
+> **Total XP:** 8493
+> **Streak:** 28 weeks
+
+✅ **What I Completed:**
+- Completed the "Introduction to Information Security" module on HTB Academy (and reached level 24)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/293>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/09-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/09-e2030-cert.png)

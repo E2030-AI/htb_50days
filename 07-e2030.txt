@@ -1,0 +1,21 @@
+# DAY 7
+
+-# Date: 2026-11-20
+
+🎯 **What I Worked On:**
+I noticed one more unfinished module, "DNS Enumeration Using Python," so I decided to clear it off my list
+
+📈 **Progress:**
+
+> **Level:** 23
+> **Total XP:** 7880
+> **Streak:** 28 weeks
+
+✅ **What I Completed:**
+- Completed the "DNS Enumeration Using Python" module on HTB Academy (and reached level 23)
+- The badge name "Didn't know a python can do that" gave me a good laugh!
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/27>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/07-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/07-e2030-cert.png)

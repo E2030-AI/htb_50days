@@ -1,0 +1,20 @@
+# DAY 22
+
+-# Date: 2026-12-05
+
+🎯 **What I Worked On:**
+With a free weekend on my hands, I took on another time-consuming yet fairly easy module today: "Network Foundations". Keeping the momentum going, I jumped up 2 more levels.
+
+📈 **Progress:**
+
+> **Level:** 33
+> **Total XP:** 14233
+> **Streak:** 30 weeks
+
+✅ **What I Completed:**
+- Completed the "Network Foundations" module on HTB Academy (and reached level 33)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/289>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/22-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/22-e2030-cert.png)

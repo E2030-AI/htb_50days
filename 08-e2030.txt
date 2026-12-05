@@ -1,0 +1,21 @@
+# DAY 8
+
+-# Date: 2026-11-21
+
+🎯 **What I Worked On:**
+Since I had a bit more time on my hands today, I decided to tackle a topic that’s almost completely new to me – Windows Registry keys. To get my feet wet, I picked up a Sherlock challenge called "Baggage" (rated "very easy"!).
+
+📈 **Progress:**
+
+> **Level:** 23
+> **Total XP:** 8173
+> **Streak:** 28 weeks
+
+✅ **What I Completed:**
+- Completed the "Baggage" Sherlock
+- While the questions regarding file names were pretty straightforward, I ended up spending quite a bit of time hunting down the exact timestamps.
+
+📎 **Proof:**
+⠀
+[Solved Sherlock - Baggage](<https://labs.hackthebox.com/achievement/sherlock/3508185/1359>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/08-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/08-e2030-cert.png)

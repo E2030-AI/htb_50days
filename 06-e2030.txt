@@ -1,0 +1,20 @@
+# DAY 6
+
+-# Date: 2026-11-19
+
+🎯 **What I Worked On:**
+Since my schedule was pretty tight today, I didn't have much room for a long study session. So, I tackled a mini-module instead and went through "Public Key Infrastructure".
+
+📈 **Progress:**
+
+> **Level:** 22
+> **Total XP:** 7360
+> **Streak:** 28 weeks
+
+✅ **What I Completed:**
+- Completed the "Public Key Infrastructure" mini module on HTB Academy (and reached level 22)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/326>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/06-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/06-e2030-cert.png)

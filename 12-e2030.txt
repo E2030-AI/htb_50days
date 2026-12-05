@@ -1,0 +1,20 @@
+# DAY 12
+
+-# Date: 2026-11-25
+
+🎯 **What I Worked On:**
+Today, I decided to take it a bit easier with the "Phishing Email Analysis (LetsDefend)" module. I was pleasantly surprised to find my favorite editor, Notepad++, waiting for me on the lab machine.
+
+📈 **Progress:**
+
+> **Level:** 25
+> **Total XP:** 9203
+> **Streak:** 29 weeks
+
+✅ **What I Completed:**
+- Completed the "Phishing Email Analysis (LetsDefend)" module on HTB Academy (and reached level 25)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/540>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/12-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/12-e2030-cert.png)

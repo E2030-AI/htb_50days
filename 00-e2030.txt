@@ -1,0 +1,23 @@
+# DAY 0
+
+-# Date: 2026-11-13
+
+🎯 **What I Worked On:**
+Starting the 50 Days HTB challenge. I set up a dedicated working folder on my desktop and reviewed my upcoming schedule. Until now, I used to hit the required 200 XP for my streak just once a week, so I’ll need to shift my habits toward daily activity, more like what other platforms require. Still, I’m genuinely excited about getting started on this. My plan is to focus on Academy theory, Machines, and throw some Sherlocks into the mix as well.
+
+📈 **Progress:**
+
+> **Starting stats:** 
+> 
+> **Level:** 20
+> **Total XP:** 6355
+> **Streak:** 26 weeks
+
+✅ **What I Completed:**
+- Created a dedicated working directory for challenge materials
+- Checked profile accessibility and logged initial baseline stats
+- Got everything ready for the next 50 days
+
+📎 **Proof:**
+⠀
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/00-e2030.png)

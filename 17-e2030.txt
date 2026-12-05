@@ -1,0 +1,21 @@
+# DAY 17
+
+-# Date: 2026-11-30
+
+🎯 **What I Worked On:**
+While browsing the challenges today, I came across one with an intriguing name: "TreeCrypt" (rated Easy). Since assembly has been on my mind a lot lately, it immediately caught my attention, and I dove right into it with high hopes. It turned out to be not quite as "easy" as I had expected, costing me a fair amount of time, sweat and frustration - especially in those moments when I thought I had finally cracked it, only to realize I needed to dig even deeper. In the end, though, I finally managed to capture the flag.
+
+📈 **Progress:**
+
+> **Level:** 27
+> **Total XP:** 10098
+> **Streak:** 30 weeks
+
+✅ **What I Completed:**
+- Completed the "TreeCrypt" challenge (and reached level 27)
+- Earned XP to hit a 30-week streak (and I earned another streak freeze)
+
+📎 **Proof:**
+⠀
+[Solved Challenge - "TreeCrypt"](<https://labs.hackthebox.com/achievement/challenge/3508185/1963>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/17-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/17-e2030-cert.png)

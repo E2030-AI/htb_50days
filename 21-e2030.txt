@@ -1,0 +1,20 @@
+# DAY 21
+
+-# Date: 2026-12-04
+
+🎯 **What I Worked On:**
+Today wasn't quite as packed as yesterday (or the day before - finally!), so I tackled a longer module: "Windows Fundamentals (LetsDefend)". It turned out to be a great way to spend a Friday evening, resulting in jumping up 2 whole levels and earning the "Skilled" rank!
+
+📈 **Progress:**
+
+> **Level:** 31
+> **Total XP:** 12813
+> **Streak:** 30 weeks
+
+✅ **What I Completed:**
+- Completed the "Windows Fundamentals (LetsDefend)" module on HTB Academy (and reached level 31)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/541>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/21-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/21-e2030-cert.png)
