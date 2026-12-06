@@ -12,7 +12,7 @@ Feeling a bit confused about the "25th Day Issue", I kept things light today (Da
 > **Streak:** 30 weeks
 
 ✅ **What I Completed:**
-- Completed the "Network Packet Analysis" module on HTB Academy (and reached level 33)
+- Completed the "Network Packet Analysis" module on HTB Academy
 
 📎 **Proof:**
 ⠀
