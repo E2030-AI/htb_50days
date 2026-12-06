@@ -1,0 +1,20 @@
+# DAY 23
+
+-# Date: 2026-12-06
+
+🎯 **What I Worked On:**
+Feeling a bit confused about the "25th Day Issue", I kept things light today (Day 23) and just completed a short module: "Network Packet Analysis". Hoping things get cleared up soon.
+
+📈 **Progress:**
+
+> **Level:** 33
+> **Total XP:** 14533
+> **Streak:** 30 weeks
+
+✅ **What I Completed:**
+- Completed the "Network Packet Analysis" module on HTB Academy (and reached level 33)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/325>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/23-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/23-e2030-cert.png)
