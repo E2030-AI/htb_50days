@@ -1,0 +1,21 @@
+# DAY 24
+
+-# Date: 2026-12-07
+
+🎯 **What I Worked On:**
+Continuing with lighter tasks today (Day 24, by my count), I finished a purely theoretical module: "Cyber Kill Chain", and earned enough XP to keep my 31-week streak alive.
+
+📈 **Progress:**
+
+> **Level:** 33
+> **Total XP:** 15043
+> **Streak:** 31 weeks
+
+✅ **What I Completed:**
+- Completed the "Cyber Kill Chain" module on HTB Academy
+- Earned XP to hit a 31-week streak
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/331>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/24-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/24-e2030-cert.png)
