@@ -1,0 +1,20 @@
+# DAY 25
+
+-# Date: 2026-12-08
+
+🎯 **What I Worked On:**
+With Tuesdays being as busy as ever), I opted for another theoretical module today: "MITRE ATT&CK Framework". It's surprising how much XP these lighter modules offer, though it worked in my favor, helping me reach level 35 today.
+
+📈 **Progress:**
+
+> **Level:** 35
+> **Total XP:** 15718
+> **Streak:** 31 weeks
+
+✅ **What I Completed:**
+- Completed the "MITRE ATT&CK Framework" module on HTB Academy (and reached level 35)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/332>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/25-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/25-e2030-cert.png)
