@@ -1,0 +1,20 @@
+# DAY 26
+
+-# Date: 2026-12-09
+
+🎯 **What I Worked On:**
+Unfortunately, today is just as busy, so I tackled another purely theoretical module: "Identifying Threats and Malicious Software". It wasn't a hands-on lab day, but it still felt good to keep the momentum going.
+
+📈 **Progress:**
+
+> **Level:** 35
+> **Total XP:** 15883
+> **Streak:** 31 weeks
+
+✅ **What I Completed:**
+- Completed the "Identifying Threats and Malicious Software" module on HTB Academy
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](https://academy.hackthebox.com/achievement/2642795/333>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/26-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/26-e2030-cert.png)
