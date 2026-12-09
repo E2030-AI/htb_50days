@@ -16,5 +16,5 @@ Unfortunately, today is just as busy, so I tackled another purely theoretical mo
 
 📎 **Proof:**
 ⠀
-[Module Completion Certificate](https://academy.hackthebox.com/achievement/2642795/333>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/26-e2030.png)
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/333>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/26-e2030.png)
 [⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/26-e2030-cert.png)
