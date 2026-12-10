@@ -1,0 +1,20 @@
+# DAY 27
+
+-# Date: 2026-12-10
+
+🎯 **What I Worked On:**
+With a deadline for one of my (boring) projects just a few hours away, I guilt-free jumped into a module on HTB instead. I went with "Introduction to Bash Scripting (LetsDefend)", labeled as Medium. Honestly, I was a bit disappointed - in my opinion, it's definitely an Easy. Oh well, at least my boring project won't suffer for it (unfortunately).
+
+📈 **Progress:**
+
+> **Level:** 35
+> **Total XP:** 16063
+> **Streak:** 31 weeks
+
+✅ **What I Completed:**
+- Completed the "Introduction to Bash Scripting (LetsDefend)" module on HTB Academy
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/536>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/27-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/27-e2030-cert.png)
