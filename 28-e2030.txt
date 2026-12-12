@@ -1,0 +1,21 @@
+# DAY 28
+
+-# Date: 2026-12-11
+
+🎯 **What I Worked On:**
+With the weekend finally here and a bit more time on my hands, I started browsing for modules that take a bit more effort. I found "Intro to Network Traffic Analysis", which listed an estimated completion time of 1 day and a Medium difficulty. Having learned from yesterday's experience, I figured it would actually be an "Easy" and eagerly jumped in. At first, it really was easy, though things got pretty interesting toward the end when I had to dig through logs in Wireshark. It wasn't overly difficult, just quite time-consuming, and the module ended up taking me a few hours overall. On the bright side, it gave so much XP that I jumped up 3 whole levels!
+P.S. The completion date shows up as the next day because I finished the module after midnight in my time zone.
+
+📈 **Progress:**
+
+> **Level:** 38
+> **Total XP:** 18563
+> **Streak:** 31 weeks
+
+✅ **What I Completed:**
+- Completed the "Intro to Network Traffic Analysis" module on HTB Academy (and reached level 38)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/81>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/28-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/28-e2030-cert.png)
