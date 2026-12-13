@@ -1,0 +1,21 @@
+# DAY 29
+
+-# Date: 2026-12-12
+
+🎯 **What I Worked On:**
+Another chill weekend day, so I went looking for something a bit longer. My choice landed on "Applications of AI in InfoSec". While the theory itself was fairly straightforward, I ended up spending several hours on the model training tasks. Both the coding and the actual training took up a ton of time. At first, I tried doing everything locally on my Kali machine - I ran into scikit-learn version compatibility issues, and once I finally fixed those, the dataset and model file sizes completely overwhelmed my drive (my disk space is super tight). After switching over to the VM, I hit another wall with training times reaching up to a dozen or so minutes per run - which might not sound like much on its own, but definitely adds up when you need multiple attempts. In the end, I managed to push through and finish everything, and the XP I earned was enough to level up. Now at 3 AM I'm completely exhausted, but it was totally worth it - the satisfaction is huge.
+P.S. Just like yesterday, the completion date shows up as the next day because I finished this module after midnight in my time zone.
+
+📈 **Progress:**
+
+> **Level:** 39
+> **Total XP:** 19263
+> **Streak:** 31 weeks
+
+✅ **What I Completed:**
+- Completed the "Applications of AI in InfoSec" module on HTB Academy (and reached level 38)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/292>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/29-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/29-e2030-cert.png)
