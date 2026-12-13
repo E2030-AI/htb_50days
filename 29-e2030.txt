@@ -13,7 +13,7 @@ P.S. Just like yesterday, the completion date shows up as the next day because I
 > **Streak:** 31 weeks
 
 ✅ **What I Completed:**
-- Completed the "Applications of AI in InfoSec" module on HTB Academy (and reached level 38)
+- Completed the "Applications of AI in InfoSec" module on HTB Academy (and reached level 39)
 
 📎 **Proof:**
 ⠀
