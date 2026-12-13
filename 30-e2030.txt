@@ -1,0 +1,21 @@
+# DAY 30
+
+-# Date: 2026-12-13
+
+🎯 **What I Worked On:**
+Not the best day for me personally, so even though I had more free time on my hands, I really wasn't in the mood for heavy tasks. I decided to go with a fairly short module instead: "Malicious Document Analysis (LetsDefend)" - though I still ran into some annoying clipboard issues along the way.
+P.S. Managed to finish before midnight today!
+
+📈 **Progress:**
+
+> **Level:** 39
+> **Total XP:** 19923
+> **Streak:** 31 weeks
+
+✅ **What I Completed:**
+- Completed the "Malicious Document Analysis (LetsDefend)" module on HTB Academy
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/538>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/30-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/30-e2030-cert.png)
