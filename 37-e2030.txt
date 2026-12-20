@@ -1,0 +1,20 @@
+# DAY 37
+
+-# Date: 2026-12-20
+
+🎯 **What I Worked On:**
+After that hands-on streak, I wanted to switch things up with a machine or a Sherlock - except a full disk has been messing with my setup lately. Slightly annoyed, I pivoted to "Android Fundamentals" module instead, even though mobile isn't really my thing. Despite the "Fundamental" label, it put up a fight, mostly because BlueStacks refused to cooperate on the same cramped drive. I still got it all done in the end and hit level 46, unlocking the new "Professional" title - way over the top, honestly, though it looks pretty great and I'm genuinely happy about it.
+
+📈 **Progress:**
+
+> **Level:** 46
+> **Total XP:** 27063
+> **Streak:** 32 weeks
+
+✅ **What I Completed:**
+- Completed the "Android Fundamentals" module on HTB Academy (and reached level 46)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/195>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/37-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/37-e2030-cert.png)
