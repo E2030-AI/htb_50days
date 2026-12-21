@@ -1,0 +1,21 @@
+# DAY 38
+
+-# Date: 2026-12-21
+
+🎯 **What I Worked On:**
+Since I'm stuck with Academy modules for now, I went with a short one today that actually caught my eye: "Brief Intro to Hardware Attacks", especially the side-channel section. Turns out it really meant "brief intro", leaving me wanting way more - I'm not sure if there are more hardware modules on here. Either way, today's weekly streak is officially locked in.
+
+📈 **Progress:**
+
+> **Level:** 46
+> **Total XP:** 27423
+> **Streak:** 33 weeks
+
+✅ **What I Completed:**
+- Completed the "Brief Intro to Hardware Attacks" module on HTB Academy
+- Earned XP to hit a 33-week streak
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/230>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/38-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/38-e2030-cert.png)
