@@ -1,0 +1,20 @@
+# DAY 39
+
+-# Date: 2026-12-22
+
+🎯 **What I Worked On:**
+I'm slowly running out of "blue" Tier 0 modules, though I managed to dig up one more fairly short and straightforward one: "DFIR with EDR". It turned out to be a pretty enjoyable bit of digging through Sysmon logs.
+
+📈 **Progress:**
+
+> **Level:** 47
+> **Total XP:** 28163
+> **Streak:** 33 weeks
+
+✅ **What I Completed:**
+- Completed the "DFIR with EDR" module on HTB Academy (and reached level 47)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/330>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/39-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/39-e2030-cert.png)
