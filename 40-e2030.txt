@@ -1,0 +1,20 @@
+# DAY 40
+
+-# Date: 2026-12-23
+
+🎯 **What I Worked On:**
+I had plenty of free time today, so I grabbed the "Introduction to Windows Command Line" module. It had a 4-day estimated completion time, though I figured that since it’s rated Easy, that timeline is mostly meant for complete beginners. I’ll freely admit that I only skimmed through the theory (just enough to see what I needed to know) since it’s really basic stuff, and jumped straight into the hands-on tasks. I have to say, it actually took a decent amount of time - though definitely way less than four days. I really enjoyed the final challenge, where each user's flag doubled as the password for the next one. Finishing the module earned me a massive amount of XP and bumped me up by 2 levels!
+
+📈 **Progress:**
+
+> **Level:** 49
+> **Total XP:** 30398
+> **Streak:** 33 weeks
+
+✅ **What I Completed:**
+- Completed the "Introduction to Windows Command Line" module on HTB Academy (and reached level 49)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/167>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/40-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/40-e2030-cert.png)
