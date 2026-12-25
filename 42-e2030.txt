@@ -1,0 +1,20 @@
+# DAY 42
+
+-# Date: 2026-12-25
+
+🎯 **What I Worked On:**
+Still in the holiday mood for some light OSINT tasks, so I jumped into another very easy challenge of this kind - "Social Media Investigation Hub"
+
+📈 **Progress:**
+
+> **Level:** 49
+> **Total XP:** 30658
+> **Streak:** 33 weeks
+
+✅ **What I Completed:**
+- Completed the "Social Media Investigation Hub" challenge
+
+📎 **Proof:**
+⠀
+[Solved Challenge - "Social Media Investigation Hub"](<https://labs.hackthebox.com/achievement/challenge/3508185/975>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/42-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/42-e2030-cert.png)
