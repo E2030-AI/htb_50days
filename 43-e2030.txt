@@ -1,0 +1,20 @@
+# DAY 43
+
+-# Date: 2026-12-26
+
+🎯 **What I Worked On:**
+OK, this is the last day of holiday slacking, I promise! Diving into the next part of the same story with a very easy OSINT challenge – "The Suspicious Domain".
+
+📈 **Progress:**
+
+> **Level:** 49
+> **Total XP:** 30788
+> **Streak:** 33 weeks
+
+✅ **What I Completed:**
+- Completed the "The Suspicious Domain" challenge
+
+📎 **Proof:**
+⠀
+[Solved Challenge - "The Suspicious Domain"](<https://labs.hackthebox.com/achievement/challenge/3508185/973>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/43-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/43-e2030-cert.png)
