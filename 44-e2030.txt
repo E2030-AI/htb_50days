@@ -1,0 +1,20 @@
+# DAY 44
+
+-# Date: 2026-12-27
+
+🎯 **What I Worked On:**
+True to yesterday's resolution, I tackled a bigger module today: "Introduction to C#". Having been stuck strictly in Python for a while now, I figured it was time for a C# refresher, as I used to code in it quite a bit. Just like switching to Python used to result in extra semicolons, today I kept forgetting them. Mission accomplished in the end, though!
+
+📈 **Progress:**
+
+> **Level:** 50
+> **Total XP:** 31493
+> **Streak:** 33 weeks
+
+✅ **What I Completed:**
+- Completed the "Introduction to C#" module on HTB Academy (and reached level 50)
+
+📎 **Proof:**
+⠀
+[Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/228>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/44-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/44
