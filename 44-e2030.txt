@@ -17,4 +17,4 @@ True to yesterday's resolution, I tackled a bigger module today: "Introduction t
 📎 **Proof:**
 ⠀
 [Module Completion Certificate](<https://academy.hackthebox.com/achievement/2642795/228>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/44-e2030.png)
-[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/44
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/44-e2030-cert.png)
