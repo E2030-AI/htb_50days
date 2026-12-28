@@ -3,7 +3,7 @@
 -# Date: 2026-12-28
 
 🎯 **What I Worked On:**
-Now that I've finally resolved my full disk space issues, I eagerly jumped back into some hands-on action. First up was the "Connected" machine - supposedly not too difficult - and while the user flag was indeed pretty straightforward, the privilege escalation gave me quite a bit of trouble.
+Now that I've finally resolved my full disk space issues, I eagerly jumped back into some hands-on action. First up was the "Connected" machine - supposedly not too difficult - and while the user flag was indeed pretty straightforward, the privilege escalation gave me quite a bit of trouble. Clearly, I still have a lot to learn and need to work more on my privesc skills.
 
 📈 **Progress:**
 
