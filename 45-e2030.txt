@@ -1,0 +1,21 @@
+# DAY 45
+
+-# Date: 2026-12-28
+
+🎯 **What I Worked On:**
+Now that I've finally resolved my full disk space issues, I eagerly jumped back into some hands-on action. First up was the "Connected" machine - supposedly not too difficult - and while the user flag was indeed pretty straightforward, the privilege escalation gave me quite a bit of trouble.
+
+📈 **Progress:**
+
+> **Level:** 50
+> **Total XP:** 31943
+> **Streak:** 34 weeks
+
+✅ **What I Completed:**
+- Completed the "Connected" machine
+- Earned XP to hit a 34-week streak
+
+📎 **Proof:**
+⠀
+[Solved Machine - "Connected"](<https://labs.hackthebox.com/achievement/machine/3508185/906>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/45-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/45-e2030-cert.png)
