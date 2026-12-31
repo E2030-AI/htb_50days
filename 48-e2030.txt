@@ -1,0 +1,20 @@
+# DAY 48
+
+-# Date: 2026-12-31
+
+🎯 **What I Worked On:**
+I've really gotten into the groove with these challenges, so today I tackled another one: "Broken Shell". I've noticed that the ones tagged as "Misc" tend to be the most interesting (plus, the icon reminds me of Aperture Science, haha) - and this one was no exception.
+
+📈 **Progress:**
+
+> **Level:** 51
+> **Total XP:** 32913
+> **Streak:** 34 weeks
+
+✅ **What I Completed:**
+- Completed the "Broken Shell" challenge
+
+📎 **Proof:**
+⠀
+[Solved Challenge - "Broken Shell"](<https://labs.hackthebox.com/achievement/challenge/3508185/883>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/48-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/48-e2030-cert.png)
