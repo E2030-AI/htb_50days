@@ -1,0 +1,20 @@
+# DAY 49
+
+-# Date: 2027-01-01
+
+🎯 **What I Worked On:**
+On the second-to-last day of the hackathon, I looked for another challenge in the "Misc" category, hoping it would live up to my observation that they're the most interesting ones. I picked "ShinyHunter," which is all about drawing Pokemon - and I wasn't wrong, it turned out to be a really fun puzzle. Oh, and I was initially tempted to just run a multithreaded script and spam attempts until it hit, haha, though I figured that definitely wasn't the intended solution ;)
+
+📈 **Progress:**
+
+> **Level:** 51
+> **Total XP:** 33173
+> **Streak:** 34 weeks
+
+✅ **What I Completed:**
+- Completed the "ShinyHunter" challenge
+
+📎 **Proof:**
+⠀
+[Solved Challenge - "Shiny Hunter"](<https://labs.hackthebox.com/achievement/challenge/3508185/701>)[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/49-e2030.png)
+[⠀](https://raw.githubusercontent.com/E2030-AI/htb_50days/main/49-e2030-cert.png)
